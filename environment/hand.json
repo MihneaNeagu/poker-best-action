@@ -1,0 +1,16 @@
+{
+    "hole_cards": [
+        "As",
+        "Ks"
+    ],
+    "community_cards": [
+        "Ah",
+        "Kh",
+        "Kd"
+    ],
+    "pot_size": 300,
+    "bet_to_call": 100,
+    "position": "late",
+    "stack": 2000,
+    "num_players": 2
+}
